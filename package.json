@@ -1,0 +1,17 @@
+{
+  "name": "backend-bootcamp",
+  "version": "1.0.0",
+  "description": "backend bootcamp",
+  "license": "ISC",
+  "author": "shikhar shahi",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "start": "nodemon main.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
